@@ -23,7 +23,7 @@
 </p>
 
 <details>
-<summary><b>▸ Expand TalentPrep — Integrated Architecture, 5 Microservices &amp; UI Screenshots</b></summary>
+<summary><b> Expand TalentPrep — Integrated Architecture, 5 Microservices &amp; UI Screenshots</b></summary>
 
 <br/>
 
@@ -73,7 +73,7 @@
 </p>
 
 <details>
-<summary><b>▸ Expand Banking Transaction System — Concurrency Control, Architecture &amp; Stack</b></summary>
+<summary><b> Expand Banking Transaction System — Concurrency Control, Architecture &amp; Stack</b></summary>
 
 <br/>
 
@@ -97,7 +97,7 @@
 </p>
 
 <details>
-<summary><b>▸ Expand Event-Driven Auth System — Multi-Module Security &amp; Engineering Decisions</b></summary>
+<summary><b> Expand Event-Driven Auth System — Multi-Module Security &amp; Engineering Decisions</b></summary>
 
 <br/>
 
@@ -122,7 +122,7 @@
 </p>
 
 <details>
-<summary><b>▸ Expand Fake News Detection — Polyglot Pipeline, Multilingual NLP &amp; Repositories</b></summary>
+<summary><b> Expand Fake News Detection — Polyglot Pipeline, Multilingual NLP &amp; Repositories</b></summary>
 
 <br/>
 
