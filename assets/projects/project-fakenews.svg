@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Fake News Detection: Three-repo verification platform uniting JWT Spring Boot APIs with FastAPI ML.">
+  <defs>
+    <linearGradient id="bg-project-fakenews.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151C25"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <radialGradient id="glow-project-fakenews.svg" cx="82%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-project-fakenews.svg" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#38BDF8" stroke-opacity="0.06"/>
+    </pattern>
+    <clipPath id="clip-project-fakenews.svg"><rect width="1200" height="370" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-project-fakenews.svg)">
+    <rect width="1200" height="370" fill="url(#bg-project-fakenews.svg)"/>
+    <rect x="720" width="480" height="370" fill="url(#grid-project-fakenews.svg)"/>
+    <rect width="1200" height="370" fill="url(#glow-project-fakenews.svg)"/>
+
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="56" y="60" font-size="12" letter-spacing="2.4" fill="#38BDF8">04 · POLYGLOT BACKEND + NLP · SPRING BOOT · 2026</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="54" y="118" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">Fake News Detection</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="56" y="158" font-size="16.5" fill="#94A3B8">Three-repo verification platform uniting JWT Spring Boot APIs with FastAPI ML.</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="56" y="192" font-size="12" fill="#CBD5E1"><tspan fill="#36D399">BUILT ›</tspan> Text, URL scraping &amp; image OCR across English, Hindi &amp; Telugu; live on Vercel</text>
+    <line x1="56" y1="220" x2="690" y2="220" stroke="#243040"/>
+    
+    <g transform="translate(56 266)">
+      <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="28" font-weight="700" fill="#F8FAFC">3 Repos</text>
+      <text y="22" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#94A3B8">Spring Boot · FastAPI · React</text>
+    </g>
+    <g transform="translate(261 266)">
+      <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="28" font-weight="700" fill="#F8FAFC">EN / HI / TE</text>
+      <text y="22" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#94A3B8">DistilBERT &amp; IndicBERT</text>
+    </g>
+    <g transform="translate(466 266)">
+      <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="28" font-weight="700" fill="#F8FAFC">3 Inputs</text>
+      <text y="22" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#94A3B8">Text, URL &amp; OCR</text>
+    </g>
+    
+    <g><rect x="56" y="316" width="106" height="26" rx="13" fill="#151C25" stroke="#243040"/><text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="108.8" y="333" text-anchor="middle" font-size="11.5" fill="#CBD5E1">Spring Boot</text></g>
+    <g><rect x="169" y="316" width="98" height="26" rx="13" fill="#151C25" stroke="#243040"/><text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="218.0" y="333" text-anchor="middle" font-size="11.5" fill="#CBD5E1">PostgreSQL</text></g>
+    <g><rect x="275" y="316" width="75" height="26" rx="13" fill="#151C25" stroke="#243040"/><text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="312.6" y="333" text-anchor="middle" font-size="11.5" fill="#CBD5E1">FastAPI</text></g>
+    <g><rect x="358" y="316" width="98" height="26" rx="13" fill="#151C25" stroke="#243040"/><text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="407.0" y="333" text-anchor="middle" font-size="11.5" fill="#CBD5E1">DistilBERT</text></g>
+    <g><rect x="464" y="316" width="60" height="26" rx="13" fill="#151C25" stroke="#243040"/><text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="494.0" y="333" text-anchor="middle" font-size="11.5" fill="#CBD5E1">React</text></g>
+    
+  <g transform="translate(756 54)" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace'>
+    <text x="0" y="14" font-size="10" letter-spacing="2" fill="#94A3B8">POLYGLOT 3-REPO ARCHITECTURE</text>
+    <rect x="0" y="42" width="384" height="44" rx="8" fill="#151C25" stroke="#38BDF8"/>
+    <text x="16" y="69" font-size="11" fill="#F8FAFC">React Client (Vercel) · Claims &amp; Voting</text>
+    <line x1="192" y1="86" x2="192" y2="106" stroke="#38BDF8"/>
+    <rect x="0" y="106" width="384" height="44" rx="8" fill="#0B0F14" stroke="#36D399"/>
+    <text x="16" y="133" font-size="11" fill="#36D399">Spring Boot API · JWT, RBAC &amp; PostgreSQL</text>
+    <line x1="192" y1="150" x2="192" y2="170" stroke="#38BDF8"/>
+    <rect x="0" y="170" width="384" height="44" rx="8" fill="#151C25" stroke="#2563EB"/>
+    <text x="16" y="197" font-size="11" fill="#F8FAFC">FastAPI ML · DistilBERT · IndicBERT · OCR</text>
+    <text x="0" y="246" font-size="10" fill="#94A3B8">EN / HI / TE · MarianMT · Google Fact Check</text>
+    <text x="0" y="264" font-size="10" fill="#38BDF8">▸ Expand below for pipeline &amp; repo links</text>
+  </g>
+    <rect x="0.5" y="0.5" width="1199" height="369" rx="17.5" fill="none" stroke="#243040"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Technical Toolkit across 6 engineering domains">
+  <rect width="1200" height="500" rx="20" fill="#0B0F14"/>
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="19.5" fill="none" stroke="#243040"/>
+  
+  <g transform="translate(32 32)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">01  LANGUAGES</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">Java<tspan font-size="11" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' fill="#36D399" dy="-12">  PRIMARY · 8+ / 17 / 21</tspan></text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">SQL · JavaScript</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">HTML · CSS</text>
+    
+  </g>
+  <g transform="translate(420 32)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">02  FRAMEWORKS &amp; LIBRARIES</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">Spring Boot · MVC</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">Spring Security · JPA</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">Hibernate · Spring AI 2.0</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="186" font-size="10" letter-spacing="1.4" fill="#94A3B8">BACKEND CORE</text>
+  </g>
+  <g transform="translate(808 32)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">03  ARCHITECTURE &amp; SECURITY</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">Microservices · REST</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">API Gateway · OpenFeign</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">JWT · OAuth2 · HTTP/S</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="186" font-size="10" letter-spacing="1.4" fill="#94A3B8">DISTRIBUTED PERIMETER</text>
+  </g>
+  <g transform="translate(32 268)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">04  DATABASES &amp; AI</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">PostgreSQL · MySQL</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">Redis · pgvector</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">RAG · LLM Integration</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="186" font-size="10" letter-spacing="1.4" fill="#94A3B8">PERSISTENCE &amp; VECTOR SEARCH</text>
+  </g>
+  <g transform="translate(420 268)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">05  TOOLS &amp; DEVOPS</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">Git · GitHub</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">Docker · Maven</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">Postman</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="186" font-size="10" letter-spacing="1.4" fill="#94A3B8">WORKFLOW &amp; CONTAINERS</text>
+  </g>
+  <g transform="translate(808 268)">
+    <rect width="360" height="200" rx="14" fill="#151C25" stroke="#243040"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="38" font-size="11" letter-spacing="2.2" fill="#38BDF8">06  CORE CONCEPTS</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="90" font-size="28" font-weight="700" fill="#F8FAFC">OOP · DSA · Streams</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="130" font-size="18.5" font-weight="500" fill="#CBD5E1">Multithreading · Collections</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="24" y="162" font-size="17" fill="#94A3B8">Design Patterns · DBMS · OS</text>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="24" y="186" font-size="10" letter-spacing="1.4" fill="#94A3B8">CS &amp; JAVA FOUNDATIONS</text>
+  </g>
+</svg>

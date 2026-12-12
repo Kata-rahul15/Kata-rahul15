@@ -1,206 +1,174 @@
-<div align="center">
-
-<a href="https://github.com/Kata-rahul15/Rahul-Portfolio">
-  <img src="assets/hero-banner.svg" width="100%" alt="Rahul Kata — Java Backend Developer | Spring Boot, Microservices, Distributed Systems, Spring AI" />
+<a href="https://rahul-kata-dev-portfolio.vercel.app">
+  <img src="assets/hero-banner.svg" width="100%" alt="Rahul Kata — Java Backend Developer | Spring Boot, Microservices, Distributed Systems. Engineering resilient backends. Grounding intelligent systems." />
 </a>
 
-<br/><br/>
-
-<a href="https://github.com/Kata-rahul15/Rahul-Portfolio"><img src="https://img.shields.io/badge/Portfolio-Rahul--Portfolio-2563EB?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=38BDF8" alt="Portfolio Repository" /></a>
-<a href="https://github.com/Kata-rahul15"><img src="https://img.shields.io/badge/GitHub-Kata--rahul15-1E293B?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kata-rahul"><img src="https://img.shields.io/badge/LinkedIn-kata--rahul-0A66C2?style=for-the-badge&labelColor=0B0F19&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/kata-rahul/"><img src="https://img.shields.io/badge/LeetCode-kata--rahul-1E293B?style=for-the-badge&labelColor=0B0F19&logo=leetcode&logoColor=36D399" alt="LeetCode" /></a>
-<a href="mailto:katarahul8@gmail.com"><img src="https://img.shields.io/badge/Email-katarahul8@gmail.com-059669?style=for-the-badge&labelColor=0B0F19&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
-
-<br/>
-
-<img src="assets/section-01-about.svg" width="100%" alt="01 // About" />
-
-I am **Rahul Kata**, a 2026 Computer Science & Engineering graduate (`CGPA: 7.88`, Vignana Bharathi Institute of Technology, Ghatkesar) based in **Hyderabad, India**, focused on **Java Backend Development** and **Distributed Systems**.
-
-- **Core Focus:** Building Spring Boot microservices, concurrency-safe transactional backends, gateway-secured REST/WebSocket APIs, and Spring AI + `pgvector` RAG pipelines.
-- **Primary Stack:** Java (`17 / 21`), Spring Boot (`3.x / 4.x`), Spring Security (`JWT / OAuth2`), Spring Cloud Gateway, PostgreSQL (`pgvector`), Redis, Apache Kafka, and Docker.
-- **Industry Practice:** Completed the **JP Morgan Chase & Co. Software Engineering Virtual Experience** on Forage ([`forage-midas`](https://github.com/Kata-rahul15/forage-midas)) and currently open to **Java Backend / Spring Boot / Software Engineer** roles.
-
-<br/>
-
-<img src="assets/section-02-talentprep.svg" width="100%" alt="02 // Flagship Platform — TalentPrep" />
-
-### TalentPrep — Integrated AI Career Preparation Platform
-
-**TalentPrep** is a full-stack microservices platform uniting identity management, AI resume intelligence, job discovery, real-time interview simulation, Razorpay subscription billing, and AI token-cost accounting behind a single **React 19 + TypeScript** client and a reactive **Spring Cloud Gateway**.
-
-<p>
-  <a href="https://talent-prep-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-talent--prep--frontend.vercel.app-059669?style=for-the-badge&labelColor=0B0F19&logo=vercel&logoColor=36D399" alt="TalentPrep Live Demo" /></a>
-  <a href="https://github.com/Kata-rahul15/TalentPrep-AI-Power-Career-Platform"><img src="https://img.shields.io/badge/Backend_Monorepo-5_Spring_Boot_Services-2563EB?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="TalentPrep Backend Monorepo" /></a>
-  <a href="https://github.com/Kata-rahul15/TalentPrep-Frontend"><img src="https://img.shields.io/badge/Frontend-React_19_+_TS-1E293B?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=38BDF8" alt="TalentPrep Frontend Repository" /></a>
+<p align="center">
+  <a href="https://rahul-kata-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=vercel" alt="Deployed Portfolio Website" /></a>
+  <a href="https://www.linkedin.com/in/kata-rahul"><img src="https://img.shields.io/badge/LinkedIn-kata--rahul-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=linkedin" alt="LinkedIn Profile" /></a>
+  <a href="https://leetcode.com/u/kata-rahul/"><img src="https://img.shields.io/badge/LeetCode-kata--rahul-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=leetcode" alt="LeetCode Profile" /></a>
+  <a href="mailto:katarahul8@gmail.com"><img src="https://img.shields.io/badge/Email-katarahul8@gmail.com-059669?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=gmail" alt="Email katarahul8@gmail.com" /></a>
 </p>
 
-<img src="assets/talentprep-architecture.svg" width="100%" alt="TalentPrep 6-Component Microservices Architecture: React 19 Client, API Gateway (:8080), Authentication-Service (:8081), Resume-RAG-Service (:8082), Interview-Service (:8083), and Payment-Service (:8084)" />
+<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Rahul." />
+<img src="assets/about-intro.svg" width="100%" alt="About Rahul Kata: Java Backend Developer, B.Tech CSE at VBIT Ghatkesar (CGPA 7.88), JP Morgan Chase Virtual Experience on Forage. Focus on microservices, ACID concurrency, and Spring AI RAG." />
+
+<img src="assets/title-work.svg" width="100%" alt="02 Selected Work — Systems built to scale." />
+
+<a href="https://github.com/Kata-rahul15/TalentPrep-AI-Power-Career-Platform"><img src="assets/projects/project-talentprep.svg" width="100%" alt="TalentPrep Platform: Integrated AI career platform uniting Spring Cloud Gateway, Authentication, Resume-RAG, Interview, and Payment microservices with React 19." /></a>
+<p align="center">
+  <a href="https://talent-prep-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-talent--prep--frontend.vercel.app-059669?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=vercel" alt="TalentPrep Live Demo" /></a>
+  <a href="https://github.com/Kata-rahul15/TalentPrep-AI-Power-Career-Platform"><img src="https://img.shields.io/badge/Repository-TalentPrep_Backend-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=github" alt="TalentPrep Backend Repository" /></a>
+  <a href="https://github.com/Kata-rahul15/TalentPrep-Frontend"><img src="https://img.shields.io/badge/Frontend-TalentPrep_UI-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=react" alt="TalentPrep Frontend Repository" /></a>
+  <a href="https://rahul-kata-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Case_Study-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=vercel" alt="Portfolio Case Study" /></a>
+</p>
+
+<details>
+<summary><b>▸ Expand TalentPrep — Integrated Architecture, 5 Microservices &amp; UI Screenshots</b></summary>
 
 <br/>
 
-#### Microservices & Engineering Breakdown
+**Overview:** TalentPrep is an integrated full-stack career preparation platform combining identity management, resume intelligence, job discovery, real-time interview simulation, Razorpay subscription billing, and AI token-cost accounting behind a React 19 client and reactive Spring Cloud Gateway.
 
-| Service | Port & Stack | Key Engineering Responsibilities |
-| :--- | :--- | :--- |
-| **API Gateway** | `:8080` · Spring Cloud Gateway WebFlux | Single public HTTP/WebSocket perimeter; fail-closed Redis JWT blacklist & user-block checks; double-submit CSRF (`X-XSRF-TOKEN`); trusted identity header injection; blocks external `/internal/**` calls; async cold-start wake-up probes (`/api/system/wakeup`). |
-| **Authentication-Service** | `:8081` · Spring Boot 4.0.3 · PostgreSQL · Redis | Stateless HS256 JWT (`15m`) & rotating refresh tokens (`7d`) in `HttpOnly` cookies; 6-digit Redis OTP + Brevo email API; Google & GitHub OAuth2; `ROLE_USER`/`ROLE_ADMIN` RBAC; internal sync endpoints (`/api/auth/internal/**`) for entitlements & usage. |
-| **Resume-RAG-Service** | `:8082` · Spring Boot 4.1 · Spring AI 2.0 · `pgvector` | Async PDF/DOC/DOCX parsing via Apache Tika (`2.9.2`) + Supabase Storage; Groq LLM profile & ATS analysis; `768-dim` Gemini embeddings in PostgreSQL `pgvector`; 5-tool Career Agent (`getResumeProfile`, `searchResumeEvidence`, `searchJobs`, `findJobsForMe`, `getJobDetails`); 60/20/20 JD matching; 6-template Resume Builder; SerpApi Google Jobs with `30m` Redis cache-aside; post-commit AI cost outbox. |
-| **Interview-Service** | `:8083` · Spring Boot 4.1 · STOMP WebSocket · OpenFeign | Adaptive multi-round interviews (Technical, Coding, Project, System Design, Behavioral) over `/ws/interviews`; OpenFeign resume context sync; durable async evaluation/follow-up/next-question workers with recovery sweeps; Monaco coding workspace via OnlineCompiler.io across 6 runtimes (Java, Python, C++, JS, TS, C); Web Speech API voice support; post-commit AI cost outbox. |
-| **Payment-Service** | `:8084` · Spring Boot 4.1 · Flyway `V1–V6` · Razorpay | Extensible Strategy/Factory/Adapter billing (V1 implements Razorpay exclusively; Stripe explicitly disabled); idempotent `FOR UPDATE` order claiming & monthly quotas (`Free` 3/3, `Pro` 10/10 ₹499, `Pro Plus` 50/50 ₹999); raw-body `HMAC-SHA256` webhooks; `ai_cost_ledger` ingestion; outbox entitlement/usage sync to Auth-Service; 9 `@Scheduled` jobs + `ApplicationReadyEvent` startup recovery under PostgreSQL lease locks. |
+- **API Gateway (`:8080`, Spring Cloud Gateway WebFlux):** Single public HTTP/WebSocket perimeter with fail-closed Redis JWT revocation & user-block checks, double-submit CSRF (`X-XSRF-TOKEN`), trusted identity header injection, external `/internal/**` blocking, and async cold-start wake-up probes (`/api/system/wakeup`).
+- **Authentication-Service (`:8081`, Spring Boot `4.0.3`):** Stateless HS256 JWT access tokens (`15m`) and rotating refresh tokens (`7d`) in `HttpOnly` cookies, 6-digit Redis OTP + Brevo email API, Google & GitHub OAuth2, `ROLE_USER`/`ROLE_ADMIN` RBAC, and internal sync endpoints (`/api/auth/internal/**`).
+- **Resume-RAG-Service (`:8082`, Spring Boot `4.1.0` + Spring AI `2.0.0`):** Async PDF/DOC/DOCX parsing via Apache Tika (`2.9.2`) + Supabase Storage, Groq LLM profile & ATS diagnostics, `768-dim` Gemini embeddings in PostgreSQL `pgvector`, 5-tool Career Agent, 60/20/20 weighted JD matching, 6-template Resume Builder, and SerpApi Google Jobs with `30m` Redis cache-aside.
+- **Interview-Service (`:8083`, Spring Boot `4.1.0` + STOMP WebSocket):** Adaptive multi-round interviews (Technical, Coding, Project, System Design, Behavioral) over `/ws/interviews`, OpenFeign resume context sync, durable async evaluation/follow-up workers with recovery sweeps, Monaco Editor + OnlineCompiler.io execution across 6 runtimes (Java, Python, C++, JS, TS, C), and Web Speech API voice support.
+- **Payment-Service (`:8084`, Spring Boot `4.1.0` + Flyway `V1–V6`):** Extensible Strategy/Factory/Adapter billing (V1 implements Razorpay exclusively; Stripe explicitly disabled), idempotent `FOR UPDATE` order claiming & monthly quotas (`Free` 3/3, `Pro` 10/10 ₹499, `Pro Plus` 50/50 ₹999), raw-body `HMAC-SHA256` webhooks, `ai_cost_ledger` ingestion, outbox entitlement/usage sync to Auth-Service, and 9 `@Scheduled` jobs + `ApplicationReadyEvent` startup recovery under PostgreSQL lease locks.
 
-#### Platform Screenshots
+<img src="assets/talentprep-architecture.svg" width="100%" alt="TalentPrep 6-Component Microservices Architecture" />
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-dashboard.png" alt="TalentPrep Candidate Dashboard" /></a>
-      <br/><sub><b>Candidate Dashboard</b> — Resume ATS readiness, interview tracks & job matching entry points</sub>
+      <br/><sub><b>Candidate Dashboard</b> — ATS status, interview tracks &amp; job matching</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-resume.png" alt="TalentPrep Resume Intelligence and Career Agent" /></a>
-      <br/><sub><b>Resume Intelligence & Career Agent</b> — ATS diagnostics, target roles & pgvector RAG chat</sub>
+      <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-resume.png" alt="TalentPrep Resume Intelligence Workspace" /></a>
+      <br/><sub><b>Resume Intelligence &amp; Career Agent</b> — ATS analysis &amp; pgvector RAG</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-interview.png" alt="TalentPrep AI Interview Studio" /></a>
-      <br/><sub><b>AI Interview Studio</b> — Adaptive multi-round practice tracks, voice/code modes & reports</sub>
+      <br/><sub><b>AI Interview Studio</b> — Adaptive multi-round tracks, voice &amp; code execution</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-billing.png" alt="TalentPrep Subscription Plans and Razorpay Checkout" /></a>
-      <br/><sub><b>Billing & Razorpay Checkout</b> — 30-day Free, Pro & Pro Plus plans with atomic quota tracking</sub>
+      <a href="https://talent-prep-frontend.vercel.app/"><img src="assets/projects/talentprep-billing.png" alt="TalentPrep Plans and Pricing" /></a>
+      <br/><sub><b>Billing &amp; Razorpay Checkout</b> — 30-day plans with atomic monthly quotas</sub>
     </td>
   </tr>
 </table>
 
-`Java 17` `Spring Boot 4.x` `Spring Cloud Gateway` `Spring AI 2.0` `Spring Security` `STOMP WebSocket` `OpenFeign` `PostgreSQL` `pgvector` `Flyway` `Redis` `Apache Tika` `Razorpay` `Docker` `React 19` `TypeScript`
+**Tech Stack:** `Java 17` `Spring Boot 4.x` `Spring Cloud Gateway` `Spring AI 2.0` `Spring Security` `STOMP WebSocket` `OpenFeign` `PostgreSQL` `pgvector` `Flyway` `Redis` `Apache Tika` `Razorpay` `Docker` `React 19` `TypeScript`
+
+</details>
 
 <br/>
 
-<img src="assets/section-03-systems.svg" width="100%" alt="03 // Core Backend Systems" />
+<a href="https://github.com/Kata-rahul15/banking-transaction-system"><img src="assets/projects/project-banking.svg" width="100%" alt="Banking Transaction System: ACID financial backend with PESSIMISTIC_WRITE locks, deterministic lock ordering, and post-commit Kafka audit events." /></a>
+<p align="center">
+  <a href="https://github.com/Kata-rahul15/banking-transaction-system"><img src="https://img.shields.io/badge/Repository-banking--transaction--system-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=github" alt="Banking Transaction System Repository" /></a>
+  <a href="https://rahul-kata-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Case_Study-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=vercel" alt="Portfolio Case Study" /></a>
+</p>
 
-### 1. Banking Management System
+<details>
+<summary><b>▸ Expand Banking Transaction System — Concurrency Control, Architecture &amp; Stack</b></summary>
 
-<a href="https://github.com/Kata-rahul15/banking-transaction-system">
-  <img src="assets/projects/card-banking.svg" width="100%" alt="Banking Management System — ACID Transaction Engine with PESSIMISTIC_WRITE and Post-Commit Kafka" />
-</a>
+<br/>
 
-> High-integrity financial transaction backend engineered in **Java 17** and **Spring Boot 3.1.5** to guarantee balance consistency under concurrent deposits, withdrawals, and inter-account transfers.
+**Overview:** High-integrity financial backend engineered in Java 17 and Spring Boot `3.1.5` to guarantee balance consistency under concurrent deposits, withdrawals, and inter-account transfers.
 
+- **Key Features:** Account creation/lookup, `DEPOSIT` / `WITHDRAW` / `TRANSFER` endpoints, transaction audit history (`TransactionRecord`), and Swagger/OpenAPI documentation.
 - **ACID & Pessimistic Locking:** Wraps balance updates in declarative `@Transactional` boundaries using `@Lock(LockModeType.PESSIMISTIC_WRITE)` (`findByIdForUpdate`) to eliminate lost updates and negative balances.
-- **Deterministic Deadlock Prevention:** Orders account locks ascendingly (`Math.min(fromId, toId)` → `Math.max(fromId, toId)`) before acquiring database locks during transfers, breaking circular-wait conditions.
-- **Precision & Post-Commit Events:** Enforces `BigDecimal` arithmetic throughout entities/services and defers Apache Kafka audit publishing via `TransactionSynchronizationManager.registerSynchronization` until `afterCommit`.
+- **Deterministic Deadlock Prevention:** Sorts account IDs (`Math.min(fromId, toId)` → `Math.max(fromId, toId)`) prior to locking during transfers, breaking circular-wait conditions across concurrent bidirectional transfers.
+- **Precision & Post-Commit Events:** Uses `BigDecimal` arithmetic throughout entities/services and defers Apache Kafka audit publishing via `TransactionSynchronizationManager.registerSynchronization` until `afterCommit` to prevent ghost events on rollback.
 
-`Java 17` `Spring Boot 3.1.5` `Spring Data JPA` `Hibernate` `MySQL` `Apache Kafka` `Springdoc OpenAPI` `Lombok`
+**Tech Stack:** `Java 17` `Spring Boot 3.1.5` `Spring Data JPA` `Hibernate` `MySQL` `Apache Kafka` `Springdoc OpenAPI` `Lombok`
 
-<p>
-  <a href="https://github.com/Kata-rahul15/banking-transaction-system"><img src="https://img.shields.io/badge/Repository-banking--transaction--system-2563EB?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="Banking Transaction System Repository" /></a>
-  <a href="https://github.com/Kata-rahul15/Rahul-Portfolio"><img src="https://img.shields.io/badge/Portfolio-Case_Study-1E293B?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=36D399" alt="Portfolio Case Study" /></a>
-</p>
-
----
-
-### 2. Event-Driven Authentication System
-
-<a href="https://github.com/Kata-rahul15/Event-Driven-Authentication_System">
-  <img src="assets/projects/card-auth.svg" width="100%" alt="Event-Driven Authentication System — Multi-Module Spring Security, JWT, OAuth2, and Redis" />
-</a>
-
-> Multi-module Maven authentication architecture (`auth-service`, `email-service`, `common-events`) built on **Java 17** and **Spring Boot 4.0.3**, serving as the standalone foundation later evolved into TalentPrep's `Authentication-Service`.
-
-- **Stateless JWT & Cookie Security:** Issues HS256 JWT access tokens (`15m`) and rotating refresh tokens (`7d`) via `HttpOnly` `SameSite` cookies with BCrypt password hashing and role-based access control.
-- **OAuth2 & Verified Email Resolution:** Integrates Google and GitHub OAuth2 login with custom success/failure handlers and primary verified-email lookup (`GithubEmail`) for private GitHub profiles.
-- **Redis OTP & Instant Revocation:** Stores 6-digit verification/password-reset OTPs with TTL expiration in Redis alongside `BlacklistService` token revocation; renders HTML emails (`verify-otp`, `welcome`, `reset-password`) via Thymeleaf (`auth-service`) alongside `email-service` (`spring-kafka`) and `common-events` module scaffolding.
-
-`Java 17` `Spring Boot 4.0.3` `Spring Security` `JWT (JJWT)` `OAuth2 (Google & GitHub)` `Redis` `MySQL` `Thymeleaf` `Maven Multi-Module`
-
-<p>
-  <a href="https://github.com/Kata-rahul15/Event-Driven-Authentication_System"><img src="https://img.shields.io/badge/Repository-Event--Driven--Authentication__System-2563EB?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="Event-Driven Authentication Repository" /></a>
-  <a href="https://github.com/Kata-rahul15/Rahul-Portfolio"><img src="https://img.shields.io/badge/Portfolio-Case_Study-1E293B?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=36D399" alt="Portfolio Case Study" /></a>
-</p>
-
----
-
-### 3. Fake News Detection System
-
-<a href="https://github.com/Kata-rahul15/fake-news-backend">
-  <img src="assets/projects/card-fakenews.svg" width="100%" alt="Fake News Detection System — Spring Boot JWT/RBAC Backend, FastAPI ML Service, and React Client" />
-</a>
-
-> Three-repository polyglot verification platform uniting a **Spring Boot 3.2.3** security & persistence API, a **Dockerized Python FastAPI** multilingual NLP service, and a live **React** frontend.
-
-- **Spring Boot Security & Persistence:** `fake-news-backend` enforces stateless JWT authentication and RBAC over prediction history, community posts/votes/comments, and admin moderation backed by **Supabase PostgreSQL**.
-- **Multilingual NLP & Evidence Pipeline:** `fake-news-fastapi-ml` supports raw text, article URL scraping (`BeautifulSoup` + `readability-lxml`), and image OCR (`PaddleOCR` + `Tesseract`) across **English, Hindi, and Telugu** using `DistilBERT`, `IndicBERT`, `MarianMT`, `SentenceTransformers`, `VADER`, and Google Fact Check API.
-
-`Java 17` `Spring Boot 3.2.3` `Spring Security` `JWT` `PostgreSQL (Supabase)` `Python` `FastAPI` `DistilBERT` `IndicBERT` `Docker` `React`
-
-<p>
-  <a href="https://fake-news-frontend-ebon.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-fake--news--frontend.vercel.app-059669?style=for-the-badge&labelColor=0B0F19&logo=vercel&logoColor=36D399" alt="Fake News Detection Live Demo" /></a>
-  <a href="https://github.com/Kata-rahul15/fake-news-backend"><img src="https://img.shields.io/badge/Backend-Spring_Boot-2563EB?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="Fake News Backend" /></a>
-  <a href="https://github.com/Kata-rahul15/fake-news-fastapi-ml"><img src="https://img.shields.io/badge/ML_Service-FastAPI-1E293B?style=for-the-badge&labelColor=0B0F19&logo=fastapi&logoColor=36D399" alt="Fake News FastAPI ML" /></a>
-  <a href="https://github.com/Kata-rahul15/fake-news-frontend"><img src="https://img.shields.io/badge/Frontend-React-1E293B?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=38BDF8" alt="Fake News Frontend" /></a>
-</p>
+</details>
 
 <br/>
 
-<img src="assets/section-04-toolkit.svg" width="100%" alt="04 // Technical Toolkit" />
+<a href="https://github.com/Kata-rahul15/Event-Driven-Authentication_System"><img src="assets/projects/project-auth.svg" width="100%" alt="Event-Driven Authentication System: Multi-module Spring Security backend with stateless JWT cookies, Google/GitHub OAuth2, and Redis OTP/revocation." /></a>
+<p align="center">
+  <a href="https://github.com/Kata-rahul15/Event-Driven-Authentication_System"><img src="https://img.shields.io/badge/Repository-Event--Driven--Authentication__System-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=github" alt="Event-Driven Authentication System Repository" /></a>
+  <a href="https://rahul-kata-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Case_Study-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=vercel" alt="Portfolio Case Study" /></a>
+</p>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `Java (Core Java, 8+, 17, 21)` *(Primary)* · `SQL` · `JavaScript` · `HTML` · `CSS` |
-| **Frameworks & Libraries** | `Spring Boot` · `Spring MVC` · `Spring Security` · `Spring Data JPA` · `Hibernate ORM` · `Spring AI` |
-| **Architecture & Security** | `Microservices Architecture` · `RESTful APIs` · `API Gateway` · `OpenFeign` · `JWT Authentication` · `OAuth2` · `JSON` · `HTTP / HTTPS` |
-| **Databases & AI** | `PostgreSQL` · `MySQL` · `Redis` · `pgvector` · `Retrieval-Augmented Generation (RAG)` · `LLM Integration` |
-| **Tools & DevOps** | `Git` · `GitHub` · `Docker` · `Maven` · `Postman` |
-| **Core Concepts** | `OOP` · `Data Structures & Algorithms` · `Java Collections` · `Exception Handling` · `Multithreading` · `Java Streams` · `Design Patterns (Singleton, Factory, Builder)` · `DBMS` · `Operating Systems` · `SDLC (Agile/Scrum)` |
+<details>
+<summary><b>▸ Expand Event-Driven Auth System — Multi-Module Security &amp; Engineering Decisions</b></summary>
 
 <br/>
 
-<img src="assets/section-05-credentials.svg" width="100%" alt="05 // Credentials and Education" />
+**Overview:** Multi-module Maven authentication architecture (`auth-service`, `email-service`, `common-events`) built on Java 17 and Spring Boot `4.0.3`, serving as the standalone identity foundation later evolved into TalentPrep's `Authentication-Service`.
 
-### Credentials & Virtual Experience
+- **Stateless JWT & Rotating Refresh Cookies:** Issues HS256 JWT access tokens (`15m`) and persistent rotating refresh tokens (`7d`) via `HttpOnly` `SameSite` cookies with BCrypt password hashing and role-based access control.
+- **OAuth2 Social Login:** Configures Google and GitHub OAuth2 authentication with custom success/failure handlers and verified primary-email lookup (`GithubEmail`) for private GitHub profiles.
+- **Redis Security & Email Templating:** Manages 6-digit verification/password-reset OTP TTLs and immediate token revocation (`BlacklistService`) in Redis; `auth-service` renders Thymeleaf HTML emails (`verify-otp`, `welcome`, `reset-password`) via `JavaMailSender`, paired with `email-service` (`spring-kafka`) and `common-events` module scaffolding.
 
-| Credential | Issuer | Scope |
+**Tech Stack:** `Java 17` `Spring Boot 4.0.3` `Spring Security` `JWT (JJWT)` `OAuth2 (Google & GitHub)` `Redis` `MySQL` `Thymeleaf` `Maven Multi-Module`
+
+</details>
+
+<br/>
+
+<a href="https://github.com/Kata-rahul15/fake-news-backend"><img src="assets/projects/project-fakenews.svg" width="100%" alt="Fake News Detection: Polyglot 3-repo verification platform combining a Spring Boot JWT/RBAC backend with a Dockerized FastAPI multilingual NLP service and React client." /></a>
+<p align="center">
+  <a href="https://fake-news-frontend-ebon.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-fake--news--frontend.vercel.app-059669?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=vercel" alt="Fake News Detection Live Demo" /></a>
+  <a href="https://github.com/Kata-rahul15/fake-news-backend"><img src="https://img.shields.io/badge/Backend-Spring_Boot-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=github" alt="Fake News Backend Repository" /></a>
+  <a href="https://github.com/Kata-rahul15/fake-news-fastapi-ml"><img src="https://img.shields.io/badge/ML_Service-FastAPI-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=fastapi" alt="Fake News FastAPI ML Repository" /></a>
+  <a href="https://github.com/Kata-rahul15/fake-news-frontend"><img src="https://img.shields.io/badge/Frontend-React-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=react" alt="Fake News Frontend Repository" /></a>
+</p>
+
+<details>
+<summary><b>▸ Expand Fake News Detection — Polyglot Pipeline, Multilingual NLP &amp; Repositories</b></summary>
+
+<br/>
+
+**Overview:** Three-repository verification platform pairing a stateless JWT-secured Spring Boot API with a Dockerized Python FastAPI NLP service and a deployed React frontend.
+
+- **Spring Boot Security & Persistence (`fake-news-backend`):** Enforces JWT authentication and RBAC over claim verification history, community posts/comments/voting, and admin oversight backed by **Supabase PostgreSQL**.
+- **Multilingual NLP & Evidence Pipeline (`fake-news-fastapi-ml`):** Processes raw text, scraped article URLs (`BeautifulSoup` + `readability-lxml`), and image screenshots (`PaddleOCR` + `Tesseract`) across **English, Hindi, and Telugu** using `DistilBERT`, `IndicBERT`, `MarianMT`, `SentenceTransformers`, `VADER`, and Google Fact Check API.
+- **Deployed React Client (`fake-news-frontend`):** Live on Vercel (`fake-news-frontend-ebon.vercel.app`) with Tailwind CSS, Radix UI, and interactive analytics.
+
+**Tech Stack:** `Java 17` `Spring Boot 3.2.3` `Spring Security` `JWT` `PostgreSQL (Supabase)` `Python` `FastAPI` `DistilBERT` `IndicBERT` `Docker` `React`
+
+</details>
+
+<img src="assets/title-toolkit.svg" width="100%" alt="03 Toolkit — The tools I reach for." />
+<img src="assets/tech-constellation.svg" width="100%" alt="Technical Toolkit across Languages, Frameworks and Libraries, Architecture and Security, Databases and AI, Tools and DevOps, and Core Concepts." />
+
+<img src="assets/title-commits.svg" width="100%" alt="04 Commit Log — A year of building." />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<img src="assets/title-credentials.svg" width="100%" alt="05 Credentials and Education — Verified foundations." />
+
+| Credential / Degree | Institution / Issuer | Scope / Details |
 | :--- | :--- | :--- |
-| **Software Engineering Virtual Experience** | JP Morgan Chase & Co. (Forage) | Practical backend engineering & financial data debugging ([`forage-midas`](https://github.com/Kata-rahul15/forage-midas)) — *virtual experience on Forage, not employment* |
+| **B.Tech — Computer Science & Engineering** | Vignana Bharathi Institute of Technology, Ghatkesar | `2022 – 2026` · CGPA `7.88` *(Class XII: 83%, SSC: GPA 9.5)* |
+| **Software Engineering Virtual Experience** | JP Morgan Chase & Co. (Forage) | Backend development & financial data tasks ([`forage-midas`](https://github.com/Kata-rahul15/forage-midas)) — *virtual experience, not employment* |
 | **Java Full Stack Certification** | Wipro | Core Java, backend services, relational persistence & web development |
 | **Foundations of Prompt Engineering** | AWS Educate | Structured LLM prompting foundations applied in Spring AI workflows |
 | **Career Edge – Young Professional** | TCS iON | Software engineering readiness & professional fundamentals |
 
-### Education
+<img src="assets/title-connect.svg" width="100%" alt="06 Connect — Let's build something reliable." />
 
-| Degree | Institution | Period | Score |
-| :--- | :--- | :--- | :--- |
-| **B.Tech — Computer Science & Engineering** | Vignana Bharathi Institute of Technology, Ghatkesar | 2022 – 2026 | CGPA: 7.88 |
-| **XII (Intermediate)** | Sri Chaitanya Junior College, ECIL | 2020 – 2022 | 83% |
-| **SSC (Secondary Schooling)** | Balaji High School, Malkajgiri | 2019 – 2020 | GPA: 9.5 |
+<p align="center">
+  <a href="https://rahul-kata-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=vercel" alt="Deployed Portfolio Website" /></a>
+  <a href="https://www.linkedin.com/in/kata-rahul"><img src="https://img.shields.io/badge/LinkedIn-kata--rahul-2563EB?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=linkedin" alt="LinkedIn Profile" /></a>
+  <a href="https://github.com/Kata-rahul15"><img src="https://img.shields.io/badge/GitHub-Kata--rahul15-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=38BDF8&logo=github" alt="GitHub Profile" /></a>
+  <a href="https://leetcode.com/u/kata-rahul/"><img src="https://img.shields.io/badge/LeetCode-kata--rahul-151C25?style=for-the-badge&labelColor=0B0F14&logoColor=36D399&logo=leetcode" alt="LeetCode Profile" /></a>
+  <a href="mailto:katarahul8@gmail.com"><img src="https://img.shields.io/badge/Email-katarahul8@gmail.com-059669?style=for-the-badge&labelColor=0B0F14&logoColor=F8FAFC&logo=gmail" alt="Email katarahul8@gmail.com" /></a>
+</p>
 
-<br/>
-
-<img src="assets/section-06-activity.svg" width="100%" alt="06 // GitHub Activity and Connect" />
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Kata-rahul15/Kata-rahul15/output/github-snake-dark.svg" />
-</picture>
-
-<br/><br/>
-
-**Open to Java Backend Developer, Spring Boot, and Distributed Systems Software Engineering roles.**
-
-<br/>
-
-<a href="https://github.com/Kata-rahul15/Rahul-Portfolio"><img src="https://img.shields.io/badge/Portfolio-Rahul--Portfolio-2563EB?style=for-the-badge&labelColor=0B0F19&logo=react&logoColor=38BDF8" alt="Portfolio Repository" /></a>
-<a href="https://www.linkedin.com/in/kata-rahul"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0B0F19&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Kata-rahul15"><img src="https://img.shields.io/badge/GitHub-Kata--rahul15-1E293B?style=for-the-badge&labelColor=0B0F19&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-<a href="https://leetcode.com/u/kata-rahul/"><img src="https://img.shields.io/badge/LeetCode-kata--rahul-1E293B?style=for-the-badge&labelColor=0B0F19&logo=leetcode&logoColor=36D399" alt="LeetCode" /></a>
-<a href="mailto:katarahul8@gmail.com"><img src="https://img.shields.io/badge/Email-katarahul8@gmail.com-059669?style=for-the-badge&labelColor=0B0F19&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
+<a href="https://rahul-kata-dev-portfolio.vercel.app">
+  <img src="assets/footer-signature.svg" width="100%" alt="Rahul Kata — Engineering resilient backends. Grounding intelligent systems." />
+</a>

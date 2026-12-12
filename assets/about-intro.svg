@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="ab-t ab-d">
+  <title id="ab-t">About Rahul Kata</title>
+  <desc id="ab-d">Java Backend Developer. B.Tech in Computer Science and Engineering at VBIT Ghatkesar, CGPA 7.88. JP Morgan Chase and Co. Software Engineering Virtual Experience on Forage. Built TalentPrep, Banking Transaction System, Event-Driven Authentication System, and Fake News Detection.</desc>
+  <defs>
+    <linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151C25"/><stop offset="1" stop-color="#0B0F14"/></linearGradient>
+    <radialGradient id="ab-glow" cx="80%" cy="20%" r="70%"><stop offset="0" stop-color="#2563EB" stop-opacity="0.28"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="420" rx="20" fill="url(#ab-bg)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#ab-glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="19.5" fill="none" stroke="#243040"/>
+
+  <!-- Terminal Window -->
+  <rect x="40" y="40" width="760" height="340" rx="14" fill="#0B0F14" stroke="#243040"/>
+  <path d="M40 54 a14 14 0 0 1 14 -14 H786 a14 14 0 0 1 14 14 V76 H40 Z" fill="#151C25"/>
+  <line x1="40" y1="76" x2="800" y2="76" stroke="#243040"/>
+  <circle cx="62" cy="58" r="5" fill="#38BDF8"/><circle cx="80" cy="58" r="5" fill="#2563EB"/><circle cx="98" cy="58" r="5" fill="#36D399"/>
+  <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="420" y="62" text-anchor="middle" font-size="11" letter-spacing="1.5" fill="#94A3B8">rahul@backend: ~</text>
+
+  <g font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="13.5">
+    <text x="72" y="124" fill="#38BDF8">$</text><text x="94" y="124" fill="#F8FAFC">whoami</text>
+    <text x="72" y="149" fill="#36D399">→</text><text x="94" y="149" fill="#CBD5E1">Rahul Kata · Java Backend Developer · Hyderabad, India</text>
+
+    <text x="72" y="182" fill="#38BDF8">$</text><text x="94" y="182" fill="#F8FAFC">cat education.txt</text>
+    <text x="72" y="207" fill="#36D399">→</text><text x="94" y="207" fill="#CBD5E1">B.Tech CSE · VBIT Ghatkesar (2022–2026) · CGPA 7.88</text>
+
+    <text x="72" y="240" fill="#38BDF8">$</text><text x="94" y="240" fill="#F8FAFC">cat experience.txt</text>
+    <text x="72" y="265" fill="#36D399">→</text><text x="94" y="265" fill="#CBD5E1">JP Morgan Chase &amp; Co. Virtual Experience (Forage)</text>
+
+    <text x="72" y="298" fill="#38BDF8">$</text><text x="94" y="298" fill="#F8FAFC">ls ./systems</text>
+    <text x="72" y="323" fill="#36D399">→</text><text x="94" y="323" fill="#CBD5E1">talentprep  banking-engine  event-driven-auth  fake-news</text>
+
+    <text x="72" y="356" fill="#38BDF8">$</text><text x="94" y="356" fill="#F8FAFC">echo $FOCUS</text>
+  </g>
+  <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="210" y="356" font-size="13.5" fill="#38BDF8">microservices · concurrency · Spring AI RAG</text>
+
+  <!-- Right 3 Highlight Cards -->
+  <g transform="translate(836 66)">
+    <rect width="324" height="88" rx="14" fill="#151C25" stroke="#243040"/>
+    <rect x="0" y="0" width="3.5" height="88" rx="1.75" fill="#38BDF8"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="22" y="26" font-size="10" letter-spacing="2" fill="#38BDF8">PRIMARY LANGUAGE</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="56" font-size="25" font-weight="700" fill="#F8FAFC">Java 17 / 21</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="76" font-size="12" fill="#94A3B8">Spring Boot 3/4 · Spring Security · JPA</text>
+  </g>
+  <g transform="translate(836 168)">
+    <rect width="324" height="88" rx="14" fill="#151C25" stroke="#243040"/>
+    <rect x="0" y="0" width="3.5" height="88" rx="1.75" fill="#2563EB"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="22" y="26" font-size="10" letter-spacing="2" fill="#38BDF8">DATA &amp; MESSAGING</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="56" font-size="25" font-weight="700" fill="#F8FAFC">PostgreSQL · Redis</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="76" font-size="12" fill="#94A3B8">pgvector · MySQL · Kafka · Docker</text>
+  </g>
+  <g transform="translate(836 270)">
+    <rect width="324" height="88" rx="14" fill="#151C25" stroke="#243040"/>
+    <rect x="0" y="0" width="3.5" height="88" rx="1.75" fill="#36D399"/>
+    <text font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' x="22" y="26" font-size="10" letter-spacing="2" fill="#36D399">ENGINEERING FOCUS</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="56" font-size="25" font-weight="700" fill="#F8FAFC">System Design</text>
+    <text font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' x="22" y="76" font-size="12" fill="#94A3B8">ACID concurrency · RAG · Gateway security</text>
+  </g>
+</svg>
